@@ -8,6 +8,7 @@ The latest stable release is v1.1.2-beta and can be downloaded [here](https://gi
 
 If you are interested in a list of functionalities, the most up-to-date version allows you to:
 
+- Access the flowchart on mobile devices;
 - Add as many courses and semesters as you want while keeping a dynamic and automatic overall design;
 - Click on courses to toggle complete/incomplete status:
 

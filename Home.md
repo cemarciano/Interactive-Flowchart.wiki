@@ -27,4 +27,8 @@ If you are interested in a list of functionalities, the most up-to-date version 
 
 ![Image showcasing a completed semester should be here](https://i.imgur.com/MsFWxko.png)
 
+- Disable flowchart editing by toggling the Lock button so you don't accidentally touch a course and unintentionally toggle its completion:
+
+![Image showcasing the lock button should be here](https://i.imgur.com/cKfhY46.png)
+
 - Resize the window without interfering with the app's resolution (except for tooltip and sliders).

@@ -27,7 +27,7 @@ If you are interested in a list of functionalities, the most up-to-date version 
 
 ![Image showcasing a completed semester should be here](https://i.imgur.com/MsFWxko.png)
 
-- Disable flowchart editing by toggling the Lock button (top right corner of the screen) so you don't accidentally touch a course and unintentionally toggle its completion. A white background means that editing is allowed, while a green background (as shown below) means editing is locked:
+- Disable flowchart editing by toggling the Lock button (top right corner of the screen) so you don't accidentally touch a course and unintentionally toggle its completion. A white background means that editing is allowed, while a green background (as shown below) means that editing is locked:
 
 ![Image showcasing the lock button should be here](https://i.imgur.com/cKfhY46.png)
 

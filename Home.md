@@ -2,7 +2,7 @@
 
 Welcome to the Interactive Flowchart wiki!
 
-The latest stable release is v1.2-beta and can be downloaded [here](https://github.com/carloseduardov8/Interactive-Flowchart/releases).
+The latest stable release is v1.2.2-beta and can be downloaded [here](https://github.com/carloseduardov8/Interactive-Flowchart/releases).
 
 ## User Guide
 
